@@ -6,9 +6,12 @@ Jeder der seinen Simulator mit mehreren vernetzten Rechnern betreibt (WideFS, ab
 Um auf das manuelle Starten der vernetzten und oft verdeckt eingebauten Rechner verzichten zu können, habe ich hier einige Scripte und einen kleinen Installer bereitgestellt.
 
 ## Voraussetzungen
+### Die Rechner
 Notwendig damit das automatische Starten über das Netzwerk funktioniert, ist die Unterstützung des Ruhezustands (Seit Windows Vista auch "Energie Sparen") der zu startenden Rechner. 
 Siehe https://de.wikipedia.org/wiki/Ruhezustand
 Kann dies im Betriebssystem nicht aktiviert werden, bitte im BIOS des Rechners sicherstellen, dass auch dort der Ruhezustand (S3 / S4) aktiviert ist.
+### Die Router
+Bei manchen Netzwerkkonstellationen kann es vorkommen, dass das Script trotz korrekter Einrichtung der PCs nicht funktioniert. In diesen Fällen könnte es sein, dass auf den Netzwerkroutern WakeOnLan (WoL) nicht erlaubt und daher im Netzwerk das "magic packet" nicht weitergeleitet wird. Ist dies der Fall, bitte in den Einstellungen des Routers / Switches sicherstellen, dass WoL in den betroffenen Netzwerksegmenten unterstützt wird.
 
 ## Installation
 Die Installation erfolgt nach Download und start des Installers von ...
