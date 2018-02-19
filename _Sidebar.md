@@ -1,5 +1,5 @@
 * [[English|English]]
   * [[Installation|English#installation]]
 * [[Deutsch|Deutsch]]
-  * [[Installation|Deutsch#voraussetzungen]]
+  * [[Voraussetzungen|Deutsch#voraussetzungen]]
   * [[Installation|Deutsch#installation]]
