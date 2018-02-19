@@ -1,4 +1,4 @@
 * [[English|English]]
-  * [[Installation|English#Installation]]
+  * [[Installation|English#installation]]
 * [[Deutsch|Deutsch]]
-  * [[Installation|Deutsch#Installation]]
+  * [[Installation|Deutsch#installation]]
