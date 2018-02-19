@@ -1,4 +1,9 @@
 # Was macht "wakeup-sim-network"?
+Es fährt alle für die Flugsimulation benötigten Rechner deines Netzwerks beim Start des Simulators automatisch hoch und nimmt dir das manuelle Einschalten der Rechner ab.
+
+## Hintergrund
+Jeder der seinen Simulator mit mehreren vernetzten Rechnern betreibt (WideFS, abgesetzte Instrumente etc.) kennt die Problemstellung, dass vor einem Flug erst mal die ganze Hardware hoch gefahren werden muss.
+Um auf das manuelle Starten der vernetzten und oft verdeckt eingebauten Rechner verzichten zu können, habe ich hier einige Scripte und einen kleinen Installer bereitgestellt, um dies zu vereinfachen.
 
 ## Voraussetzungen
 Notwendig damit das automatische Starten über das Netzwerk funktioniert, ist die Unterstützung des Ruhezustands (Seit Windows Vista auch "Energie Sparen") der zu startenden Rechner. 
