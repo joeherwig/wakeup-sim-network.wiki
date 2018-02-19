@@ -27,7 +27,8 @@ Die Installation erfolgt nach Download und start des Installers von ...
 Der Installer versucht die exe.xml des Simulators selbstständig zu finden und den benötigten Eintrag zu hinterlegen.
 Ist die exe.xml noch nicht vorhanden, aber der passende Simulator scheint installiert, so wird die exe.xml einfach angelegt.
 Konnte aber der benötigte Pfad keines unterstützen Simulators gefunden werden, kann es notwendig sein, den Eintrag selbst vorzunehmen.
-Bitte füge dazu selbst den Block ```
+Bitte füge dazu selbst den Block 
+```
 	<Launch.Addon>
 		<Name>Startup networked computers via WakeOnLan</Name>
 		<Disabled>false</Disabled>
@@ -35,6 +36,7 @@ Bitte füge dazu selbst den Block ```
                 <CommandLine>C:\wakeup-sim-network-master\wakeup-machines.ps1 C:\wakeup-sim-network-master\machines.csv</CommandLine>
 	</Launch.Addon>
 ```
+
 in deine exe.xml ein und stelle sicher, dass der Pfad im Tag `<CommandLine>` auf dein Installationverzeichnis aus dem Installationsprozess verweist.
 
 <img src="https://joeherwig.github.io/EDST-Flightsim-Scenery_Hahnweide-Kirchheim-unter-Teck/images/JOE-Simtech-Logo.svg" width="100px">
