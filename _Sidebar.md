@@ -2,6 +2,6 @@
   * [[Installation|English#installation]]
 * [[Deutsch|Deutsch]]
   * [[Was macht wakeup-sim-network?|Deutsch#was-macht-wakeup-sim-network]]
-  * [[Voraussetzungen|Deutsch#voraussetzungen]]
+  * [[Voraussetzungen|Voraussetzungen]]
   * [[Installation|Deutsch#installation]]
     * [[Klappt nicht?|Deutsch#simulator-nicht-gefunden]]
