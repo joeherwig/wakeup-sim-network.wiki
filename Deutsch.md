@@ -23,4 +23,9 @@ Bei manchen Netzwerkkonstellationen kann es vorkommen, dass das Script trotz kor
 ## Installation
 Die Installation erfolgt nach Download und start des Installers von ...
 
+### Simulator nicht gefunden
+Der Installer versucht die exe.xml des Simulators selbstständig zu finden und den benötigten Eintrag zu hinterlegen.
+Ist die exe.xml noch nicht vorhanden, aber der passende Simulator scheint installiert, so wird die exe.xml einfach angelegt.
+Konnte aber der benötigte Pfad keines unterstützen Simulators gefunden werden, kann es notwendig sein, den Eintrag selbst vorzunehmen.
+
 <img src="https://joeherwig.github.io/EDST-Flightsim-Scenery_Hahnweide-Kirchheim-unter-Teck/images/JOE-Simtech-Logo.svg" width="100px">
