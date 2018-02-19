@@ -3,7 +3,7 @@ Es fährt alle für die Flugsimulation benötigten Rechner deines Netzwerks beim
 
 ## Hintergrund
 Jeder der seinen Simulator mit mehreren vernetzten Rechnern betreibt (WideFS, abgesetzte Instrumente etc.) kennt die Problemstellung, dass vor einem Flug erst mal die ganze Hardware hoch gefahren werden muss.
-Um auf das manuelle Starten der vernetzten und oft verdeckt eingebauten Rechner verzichten zu können, habe ich hier einige Scripte und einen kleinen Installer bereitgestellt, um dies zu vereinfachen.
+Um auf das manuelle Starten der vernetzten und oft verdeckt eingebauten Rechner verzichten zu können, habe ich hier einige Scripte und einen kleinen Installer bereitgestellt.
 
 ## Voraussetzungen
 Notwendig damit das automatische Starten über das Netzwerk funktioniert, ist die Unterstützung des Ruhezustands (Seit Windows Vista auch "Energie Sparen") der zu startenden Rechner. 
