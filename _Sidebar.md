@@ -1,5 +1,6 @@
 * [[English|English]]
   * [[Installation|English#installation]]
 * [[Deutsch|Deutsch]]
+  * [[Was macht wakeup-sim-network?|Deutsch#was-macht-wakeup-sim-network]]
   * [[Voraussetzungen|Deutsch#voraussetzungen]]
   * [[Installation|Deutsch#installation]]
