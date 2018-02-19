@@ -38,5 +38,3 @@ Bitte füge dazu selbst den Block
 ```
 
 in deine exe.xml ein und stelle sicher, dass der Pfad im Tag `<CommandLine>` auf dein Installationverzeichnis aus dem Installationsprozess verweist.
-
-<img src="https://joeherwig.github.io/EDST-Flightsim-Scenery_Hahnweide-Kirchheim-unter-Teck/images/JOE-Simtech-Logo.svg" width="100px">
