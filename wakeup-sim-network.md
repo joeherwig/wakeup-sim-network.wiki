@@ -6,4 +6,4 @@ It boots up all computers you need for your flight simulation triggered by the s
 # Was macht "wakeup-sim-network"?
 Es fährt alle für die Flugsimulation benötigten Rechner deines Netzwerks beim Start des Simulators automatisch hoch und nimmt dir das manuelle Einschalten der Rechner ab.
 
-[[Mehr dazu auf hier|Deutsch]]
+[[Mehr dazu hier|Deutsch]]
