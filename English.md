@@ -1,6 +1,5 @@
 # What does "wakeup-sim-network"?
 
-
 ## Why?
 Everybody who is running his flight simulator in a networked environment with mutliple computers knows how annoying it can be to manually start all computers before being able to fly.
 I was annoyed by this manual process so i created this repository containing a brief installation and a small Installer to let your simulator boot up your networked systems.
