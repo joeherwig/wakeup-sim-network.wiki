@@ -55,4 +55,4 @@ Aus den Angaben nun die Physische-Adresse (Spalte 2 in der `machines.csv`) und d
 **Achtung**: die MAC-Adresse wird nur zur besseren Lesbarkeit mit den Bindestrichen ausgegeben. Diese werden in der `machines.csv` nicht benötigt.
 
 ## Wie funktioniert's?
-Startet der Simulator, wird das Powershell-Script `wakeup-machines.ps1` ausgeführt. Dieses lädt aus der `machines.csv` die dort hinterlegten MAC-Adressen und sendet an all diese über das Netzwerk ein Wake-On-Lan magic-packet woraufhin diese bei korregt gesetzten Einstellungen [[voraussetzungen|Voraussetzungen]] aus dem Ruhezustand aufwachen.
+Startet der Simulator, wird das Powershell-Script `wakeup-machines.ps1` ausgeführt. Dieses lädt aus der `machines.csv` die dort hinterlegten MAC-Adressen und sendet an all diese über das Netzwerk ein Wake-On-Lan magic-packet woraufhin diese bei korregt gesetzten Einstellungen [[Voraussetzungen|Voraussetzungen]] aus dem Ruhezustand aufwachen.
