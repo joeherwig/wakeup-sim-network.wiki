@@ -12,6 +12,8 @@ see [[detailierte Prerequesities|Prerequesities]] for details.
 ## Installation
 Just download the installer from [here](https://github.com/joeherwig/wakeup-sim-network/raw/master/Installer/Setup.exe) and run it on your simulation computer. It should be installed on the machine which you will continue to start manually.
 
+If you downloaded the `Setup.exe` and Windows defender warns you because the Setup isn't from a "known publisher" from Microsoft Point of View. So you can either "trust us" or just get the repository. All codes are public and can be checked before downloading. :-)
+
 ### Simulator not found
 The installer tries to find the `exe.xml` of your simulators in their respective locations and update them.
 If the exe.xml was not yet created, this is done by the Installer.

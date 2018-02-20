@@ -12,6 +12,8 @@ Details siehe [[detailierte Voraussetzungen|Voraussetzungen]]
 ## Installation
 Die Installation erfolgt nach Download und start des Installers von [hier](https://github.com/joeherwig/wakeup-sim-network/raw/master/Installer/Setup.exe).
 
+Wenn Windows-Defender eine Sicherheitswarnung ausgibt und du deswegen "lieber nicht" direkt installieren möchtest, kannst Du die Codes aus dem repository auch direkt herunter laden und die Einrichtung von Hand vornehmen.
+
 ### Simulator nicht gefunden
 Der Installer versucht die exe.xml des Simulators selbstständig zu finden und den benötigten Eintrag zu hinterlegen.
 Ist die exe.xml noch nicht vorhanden, aber der passende Simulator scheint installiert, so wird die exe.xml einfach angelegt.
