@@ -9,4 +9,4 @@
   * [[Installation|Deutsch#installation]]
     * [[Klappt nicht?|Deutsch#simulator-nicht-gefunden]]
     * [[entfernen|Deinstallation]]
-  * [[Konfiguration|Konfiguration]]
+  * [[Konfiguration|Deutsch#konfiguration]]
