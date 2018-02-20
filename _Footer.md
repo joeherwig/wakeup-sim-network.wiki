@@ -1,1 +1,2 @@
-<img src="https://joeherwig.github.io/EDST-Flightsim-Scenery_Hahnweide-Kirchheim-unter-Teck/images/JOE-Simtech-Logo.svg" width="100px" style="float:left margin: 10px;">
+<img src="https://joeherwig.github.io/EDST-Flightsim-Scenery_Hahnweide-Kirchheim-unter-Teck/images/JOE-Simtech-Logo.svg" width="100px">
+If you want to contribute to this repo, feel free, to fork and send me a pull request. :-)
