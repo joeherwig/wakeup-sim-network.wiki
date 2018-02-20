@@ -10,7 +10,7 @@ Damit Wake On Lan (WoL) über das Startup Script funktioniert, muss auf den Rech
 Details siehe [[detailierte Voraussetzungen|Voraussetzungen]]
 
 ## Installation
-Die Installation erfolgt nach Download und start des Installers von [hier](https://github.com/joeherwig/wakeup-sim-network/blob/master/Installer/Setup.exe).
+Die Installation erfolgt nach Download und start des Installers von [hier](https://github.com/joeherwig/wakeup-sim-network/raw/master/Installer/Setup.exe).
 
 ### Simulator nicht gefunden
 Der Installer versucht die exe.xml des Simulators selbstständig zu finden und den benötigten Eintrag zu hinterlegen.
