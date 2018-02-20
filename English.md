@@ -2,34 +2,33 @@
 
 
 ## Why?
-Jeder der seinen Simulator mit mehreren vernetzten Rechnern betreibt (WideFS, abgesetzte Instrumente etc.) kennt die Problemstellung, dass vor einem Flug erst mal die ganzen Rechner hoch gefahren werden müssen.
-Um auf das manuelle Starten der vernetzten und oft verdeckt eingebauten Rechner verzichten zu können, habe ich hier einige Scripte und einen kleinen Installer bereitgestellt.
+Everybody who is running his flight simulator in a networked environment with mutliple computers knows how annoying it can be to manually start all computers before being able to fly.
+I was annoyed by this manual process so i created this repository containing a brief installation and a small Installer to let your simulator boot up your networked systems.
 
 ## Prerequesities
-Damit Wake On Lan (WoL) über das Startup Script funktioniert, muss auf den Rechnern der Ruhezustand aktiv und im Netzwerk der Transport der WoL magic packets möglich sein.
-Details siehe [[detailierte Voraussetzungen|Voraussetzungen]]
+To get Wake On Lan (WoL) running via our startup script, it is neccesary that the computers to boot up support Suspend mode and WoL.
+see [[detailierte Prerequesities|Prerequesities]] for details.
 
 ## Installation
 Just download the installer from [here](https://github.com/joeherwig/wakeup-sim-network/blob/master/Installer/Setup.exe) and run it on your simulation computer. It should be installed on the machine which you will continue to start manually.
 
 ### Simulator not found
-Der Installer versucht die exe.xml des Simulators selbstständig zu finden und den benötigten Eintrag zu hinterlegen.
-Ist die exe.xml noch nicht vorhanden, aber der passende Simulator scheint installiert, so wird die exe.xml einfach angelegt.
-Konnte aber der benötigte Pfad keines unterstützen Simulators gefunden werden, so kann es notwendig sein, den Eintrag selbst vorzunehmen.
-Bitte füge dazu selbst den Block
+The installer tries to find the `exe.xml` of your simulators in their respective locations and update them.
+If the exe.xml was not yet created, this is done by the Installer.
+If you modified the pathes of your installation manually it might happen, that this installer can't find your exe.xml. In this case you need to add the block
 ```
 	<Launch.Addon>
 		<Name>Startup networked computers via WakeOnLan</Name>
 		<Disabled>false</Disabled>
 		<Path>C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe</Path>
-                <CommandLine>C:\wakeup-sim-network-master\wakeup-machines.ps1 C:\wakeup-sim-network-master\machines.csv</CommandLine>
+                <CommandLine>C:\Program Files (x86)\JOE Simtech\wakeup-sim-network\wakeup-machines.ps1 C:\Program Files (x86)\JOE Simtech\wakeup-sim-network\machines.csv</CommandLine>
 	</Launch.Addon>
 ```
-
-in deine exe.xml ein und stelle sicher, dass der Pfad im Tag `<CommandLine>` auf dein Installationverzeichnis aus dem Installationsprozess verweist.
+by yourselfe into your `exe.xml` and ensure that the path at `<CommandLine>` points to your path of this installation.
 
 ## Configuration
-Damit das Script weiß, welche Rechner zu starten sind, und wie diese Erreicht werden können, müssen noch in der Datei `machines.csv` die zu startenden Rechner hinterlegt werden.
+The wakeup-script needs to be told, which computers to start.
+This is done within the `machines.csv` in your installation path in which you add the computers to start.
 
 E. g.
 ```
@@ -40,17 +39,17 @@ FCU,FDDEF15D5401,192.168.0.13
 ```
 
 ### How can i get the configuration data?
-z. B. in Windows über die Eingabeaufforderung (Start > Ausführen) oder [Strg]+[r] und Eingabe des Befehls "cmd" gefolgt von "OK".
+E.g. in Windows via (Start > Run) oder [Strg]+[r] by entering the command "cmd" followed by pressing the "OK"-button.
 
-Daraufhin öffnet sich das Fenster mit der Kommandozeile. Dort einfach den Befehl `ipconfig /all` eingeben und mit Enter bestätigen.
-Hier am Beispiel des o. g. "Glareshield_left"-Rechners:
+Then you get the console window. There you just type `ipconfig /all` and press [Enter]
+See the "Glareshield_left" computer for instance:
 
-![ipconfig /all](img/ipconfig_en.png)
+![ipconfig /all](img/ipconfig_de.png)
 
-Aus der Liste der angezeigten Netzwerkgeräte nun das auswählen über welches der Rechner mit dem Hauptsimulationsrechner verbunden ist.
-Aus den Angaben nun die Physische-Adresse (Spalte 2 in der `machines.csv`) und die IP-Adresse (Spalte 3) in die `machines.csv` übertragen und speichern. Der Name des Rechners dient nur der besseren Lesbarkeit der Konfigurationsdatei und kann frei vergeben werden.
+Please choose from the list of available network devices that one, via that the computer is connected with the network to the main simulation computer.
+Take from the listed values the physical- (MAC-)adress (column 2 in  `machines.csv`) and the IP-Adress (column 3) into the `machines.csv` and save it. The Name of the computeris only for readability purposes and can be assigned as desired.
 
-**Take care**: die MAC-Adresse wird nur zur besseren Lesbarkeit mit den Bindestrichen ausgegeben. Diese werden in der `machines.csv` nicht benötigt.
+**Take care**: The MAC-adress contains the dashes only for a better readability. Those aren't neccesary at the `machines.csv` and are omitted.
 
 ## How does it work?
-Startet der Simulator, wird das Powershell-Script `wakeup-machines.ps1` ausgeführt. Dieses lädt aus der `machines.csv` die dort hinterlegten MAC-Adressen und sendet an all diese über das Netzwerk ein Wake-On-Lan magic-packet woraufhin diese bei korregt gesetzten Einstellungen [[voraussetzungen|#voraussetzungen]] aus dem Ruhezustand aufwachen.
+When your Simulator starts up the Powershell-Script `wakeup-machines.ps1` is executed. This reads the computers from the `machines.csv` which you configured in the step before and sends a magic-packet to all those via your network. If all  [[prerequesities|Prerequesities]] are ok they'll boot up.
