@@ -10,7 +10,7 @@ To get Wake On Lan (WoL) running via our startup script, it is neccesary that th
 see [[detailierte Prerequesities|Prerequesities]] for details.
 
 ## Installation
-Just download the installer from [here](https://github.com/joeherwig/wakeup-sim-network/blob/master/Installer/Setup.exe) and run it on your simulation computer. It should be installed on the machine which you will continue to start manually.
+Just download the installer from [here](https://github.com/joeherwig/wakeup-sim-network/raw/master/Installer/Setup.exe) and run it on your simulation computer. It should be installed on the machine which you will continue to start manually.
 
 ### Simulator not found
 The installer tries to find the `exe.xml` of your simulators in their respective locations and update them.
