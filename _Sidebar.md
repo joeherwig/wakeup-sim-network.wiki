@@ -6,6 +6,7 @@
 * [[Deutsch|Deutsch]]
   * [[Was macht wakeup-sim-network?|Deutsch#was-macht-wakeup-sim-network]]
   * [[Voraussetzungen|Voraussetzungen]]
+  * [[Download|https://github.com/joeherwig/wakeup-sim-network/raw/master/Installer/Setup.exe]]
   * [[Installation|Deutsch#installation]]
     * [[Klappt nicht?|Deutsch#simulator-nicht-gefunden]]
     * [[entfernen|Deinstallation]]
