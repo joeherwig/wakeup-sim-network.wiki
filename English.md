@@ -1,4 +1,5 @@
 # What does "wakeup-sim-network"?
+It starts all the for your simulation experience needed and networked (LAN) computers automatically, triggered by the start or your flight simulator.
 
 ## Why?
 Everybody who is running his flight simulator in a networked environment with mutliple computers knows how annoying it can be to manually start all computers before being able to fly.
