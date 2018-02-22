@@ -1,3 +1,4 @@
+<img src="img/wakeup-sim-network-logo.svg" style="max-height:100px; float:left; margin-right:25px"/>
 # What does "wakeup-sim-network" do?
 It starts all the for your simulation experience needed and networked (LAN) computers automatically, triggered by the start or your flight simulator.
 
@@ -18,15 +19,15 @@ If you downloaded the `Setup.exe` and Windows defender warns you because the Set
 The installer tries to find the `exe.xml` of your simulators in their respective locations and update them.
 If the exe.xml was not yet created, this is done by the Installer.
 If you modified the pathes of your installation manually it might happen, that this installer can't find your exe.xml. In this case you need to add the block
-```
+```xml
 	<Launch.Addon>
 		<Name>Startup networked computers via WakeOnLan</Name>
 		<Disabled>false</Disabled>
 		<Path>C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe</Path>
-                <CommandLine>C:\Program Files (x86)\JOE Simtech\wakeup-sim-network\wakeup-machines.ps1 C:\Program Files (x86)\JOE Simtech\wakeup-sim-network\machines.csv</CommandLine>
+		<CommandLine>C:\wakeup-sim-network-master\wakeup-machines.ps1 C:\wakeup-sim-network-master\machines.csv</CommandLine>
 	</Launch.Addon>
 ```
-by yourselfe into your `exe.xml` and ensure that the path at `<CommandLine>` points to your path of this installation.
+by yourself into your `exe.xml` and ensure that the path at `<CommandLine>` points to your path of this installation.
 
 ## Configuration
 The wakeup-script needs to be told, which computers to start.

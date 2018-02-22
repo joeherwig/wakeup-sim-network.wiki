@@ -1,3 +1,5 @@
+<img src="img/wakeup-sim-network-logo.svg" style="max-height:250px;  left:auto; right:auto; position:relative;"/>
+
 # What is 'wakeup-sim-network' for?
 It boots up all computers you need for your flight simulation triggered by the start of your simulator. This offloads the work of manually starting those networked computers.
 It doesn't matter whether you're running FSX or Prepar3D in your home cockpit.

@@ -1,3 +1,4 @@
+<img src="img/wakeup-sim-network-logo.svg" style="max-height:100px; float:left; margin-right:25px"/>
 # Was macht "wakeup-sim-network"?
 Es fährt alle für die Flugsimulation benötigten Rechner deines Netzwerks beim Start des Simulators automatisch hoch und nimmt dir das manuelle Einschalten der Rechner ab.
 
@@ -19,12 +20,12 @@ Der Installer versucht die exe.xml des Simulators selbstständig zu finden und d
 Ist die exe.xml noch nicht vorhanden, aber der passende Simulator scheint installiert, so wird die exe.xml einfach angelegt.
 Konnte aber der benötigte Pfad keines unterstützen Simulators gefunden werden, so kann es notwendig sein, den Eintrag selbst vorzunehmen.
 Bitte füge dazu selbst den Block
-```
+```xml
 	<Launch.Addon>
 		<Name>Startup networked computers via WakeOnLan</Name>
 		<Disabled>false</Disabled>
 		<Path>C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe</Path>
-                <CommandLine>C:\wakeup-sim-network-master\wakeup-machines.ps1 C:\wakeup-sim-network-master\machines.csv</CommandLine>
+		<CommandLine>C:\wakeup-sim-network-master\wakeup-machines.ps1 C:\wakeup-sim-network-master\machines.csv</CommandLine>
 	</Launch.Addon>
 ```
 
