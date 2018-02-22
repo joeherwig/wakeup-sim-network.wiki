@@ -1,4 +1,5 @@
-<img src="img/wakeup-sim-network-logo.svg" style="max-height:100px; float:left; margin-right:25px"/>
+<img src="https://raw.githubusercontent.com/wiki/joeherwig/wakeup-sim-network/img/wakeup-sim-network-logo.svg?sanitize=true" height="300px"/>
+
 # What does "wakeup-sim-network" do?
 It starts all the for your simulation experience needed and networked (LAN) computers automatically, triggered by the start or your flight simulator.
 

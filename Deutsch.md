@@ -1,4 +1,5 @@
-![wakeup-sim-network logo](img/wakeup-sim-network-logo.svg)
+<img src="https://raw.githubusercontent.com/wiki/joeherwig/wakeup-sim-network/img/wakeup-sim-network-logo.svg?sanitize=true" height="300px"/>
+
 # Was macht "wakeup-sim-network"?
 Es fährt alle für die Flugsimulation benötigten Rechner deines Netzwerks beim Start des Simulators automatisch hoch und nimmt dir das manuelle Einschalten der Rechner ab.
 

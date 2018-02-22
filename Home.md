@@ -1,4 +1,4 @@
-<img src="img/wakeup-sim-network-logo.svg" style="max-height:250px;  left:auto; right:auto; position:relative;"/>
+<img src="https://raw.githubusercontent.com/wiki/joeherwig/wakeup-sim-network/img/wakeup-sim-network-logo.svg?sanitize=true" height="300px"/>
 
 # What is 'wakeup-sim-network' for?
 It boots up all computers you need for your flight simulation triggered by the start of your simulator. This offloads the work of manually starting those networked computers.
