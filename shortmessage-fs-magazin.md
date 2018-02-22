@@ -1,5 +1,5 @@
-<img src="img/wakeup-sim-network-logo.svg" style="max-height:100px; float:left; margin-right:25px;"/>
-<img src="https://joeherwig.github.io/EDST-Flightsim-Scenery_Hahnweide-Kirchheim-unter-Teck/images/JOE-Simtech-Logo.svg" style="max-height:100px; float: right; margin-left:25px;">
+<img src="https://raw.githubusercontent.com/wiki/joeherwig/wakeup-sim-network/img/wakeup-sim-network-logo.svg?sanitize=true" height="150px"/>
+
 # automatischer Start vernetzter Simulationsrechner
 Jeder der Flugsimulation mit mehreren vernetzten Rechnern betreibt (WideFS, abgesetzte Instrumente etc.) kennt die Problemstellung, dass vor einem Flug erst mal die ganzen Rechner hoch gefahren werden müssen.
 
@@ -13,3 +13,5 @@ Erreicht wird dies mittels eines Addon Eintrags in der exe.xml der beim Start de
 Um einen schnellen Einstieg in das Thema zu erhalten, stehen unter https://goo.gl/whPv8a neben einem Installer für FSX und Prepar3D v2, v3 und v4 in einem Wiki auch die Anleitungen und Tips zur Einrichtung von WakeOnLan im Netzwerk zur Verfügung.
 
 Joe Herwig hat dies alles als open Source [veröffentlicht](https://github.com/joeherwig/wakeup-sim-network) und freut sich, wenn die Community dabei unterstützt, den Installer für FSX:SE und XPlane zu erweitern.
+
+<img src="https://joeherwig.github.io/EDST-Flightsim-Scenery_Hahnweide-Kirchheim-unter-Teck/images/JOE-Simtech-Logo.svg" height="100px">
