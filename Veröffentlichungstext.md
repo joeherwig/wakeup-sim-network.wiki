@@ -10,6 +10,6 @@ Damit ist es möglich, auch größere Netzwerkinstallationen so aufzusetzen, das
 
 Erreicht wird dies mittels eines Addon Eintrags in der exe.xml der beim Start des Simulators ein Script ausführt.
 
-Um einen schnellen Einstieg in das Thema zu erhalten, stehen unter https://goo.gl/whPv8a neben einem Installer für FSX und Prepar3D v2, v3 und v4 in einem Wiki auch die Anleitungen und Tips zur Einrichtung von WakeOnLan im Netzwerk zur Verfügung.
+Um einen schnellen Einstieg in das Thema zu erhalten, stehen unter https://github.com/joeherwig/wakeup-sim-network neben einem Installer für FSX und Prepar3D v2, v3 und v4 in einem Wiki auch die Anleitungen und Tips zur Einrichtung von WakeOnLan im Netzwerk zur Verfügung.
 
 Joe Herwig hat dies alles als open Source [veröffentlicht](https://github.com/joeherwig/wakeup-sim-network) und freut sich, wenn die Community dabei unterstützt, den Installer für FSX:SE und XPlane zu erweitern.
